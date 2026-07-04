@@ -1,0 +1,227 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "officer1",
+      "passwordHash": "$2b$10$oE3HvNP/tWawjYpFd3jRW.tcNUCEaYe9L62.M5tIlEQdbcNprnLVK",
+      "role": "Officer",
+      "counter": 1
+    },
+    {
+      "id": "u2",
+      "username": "officer2",
+      "passwordHash": "$2b$10$oE3HvNP/tWawjYpFd3jRW.tcNUCEaYe9L62.M5tIlEQdbcNprnLVK",
+      "role": "Officer",
+      "counter": 2
+    },
+    {
+      "id": "u3",
+      "username": "admin",
+      "passwordHash": "$2b$10$oE3HvNP/tWawjYpFd3jRW.QAKOFur.D2RPH7CAXygO7bTfgv3n5yO",
+      "role": "Admin",
+      "counter": 3
+    }
+  ],
+  "citizens": [
+    {
+      "id": "c1",
+      "name": "Rajesh Kumar",
+      "govId": "1234-5678-9012",
+      "mobile": "9876543210",
+      "lastLogin": "2026-07-04T16:51:42.604Z"
+    },
+    {
+      "id": "c2",
+      "name": "Priya Patel",
+      "govId": "9876-5432-1098",
+      "mobile": "9123456789",
+      "lastLogin": "2026-07-04T16:51:42.605Z"
+    },
+    {
+      "id": "c3",
+      "name": "Amit Singh",
+      "govId": "5555-4444-3333",
+      "mobile": "9345678901",
+      "lastLogin": "2026-07-04T16:51:42.605Z"
+    },
+    {
+      "id": "c4",
+      "name": "Sunita Sharma",
+      "govId": "1111-2222-3333",
+      "mobile": "9456789012",
+      "lastLogin": "2026-07-04T16:51:42.605Z"
+    }
+  ],
+  "tokens": [
+    {
+      "id": "t-y1",
+      "tokenNumber": "DL-M-001",
+      "serviceName": "Driving License",
+      "sessionName": "Morning",
+      "citizenName": "Ramesh Sharma",
+      "govId": "9999-8888-7777",
+      "status": "Completed",
+      "counterNumber": 1,
+      "bookingTime": "2026-07-03T09:15:00.000Z",
+      "calledTime": "2026-07-03T09:20:00.000Z",
+      "completedTime": "2026-07-03T09:35:00.000Z"
+    },
+    {
+      "id": "t-y2",
+      "tokenNumber": "DL-M-002",
+      "serviceName": "Driving License",
+      "sessionName": "Morning",
+      "citizenName": "Anil Gupta",
+      "govId": "8888-7777-6666",
+      "status": "Completed",
+      "counterNumber": 2,
+      "bookingTime": "2026-07-03T09:30:00.000Z",
+      "calledTime": "2026-07-03T09:42:00.000Z",
+      "completedTime": "2026-07-03T09:58:00.000Z"
+    },
+    {
+      "id": "t-y3",
+      "tokenNumber": "AV-M-001",
+      "serviceName": "Aadhaar Verification",
+      "sessionName": "Morning",
+      "citizenName": "Karan Mehra",
+      "govId": "7777-6666-5555",
+      "status": "No Show",
+      "counterNumber": 3,
+      "bookingTime": "2026-07-03T10:00:00.000Z",
+      "calledTime": "2026-07-03T10:15:00.000Z"
+    },
+    {
+      "id": "t-y4",
+      "tokenNumber": "AV-M-002",
+      "serviceName": "Aadhaar Verification",
+      "sessionName": "Morning",
+      "citizenName": "Neha Jha",
+      "govId": "6666-5555-4444",
+      "status": "Completed",
+      "counterNumber": 3,
+      "bookingTime": "2026-07-03T10:20:00.000Z",
+      "calledTime": "2026-07-03T10:30:00.000Z",
+      "completedTime": "2026-07-03T10:45:00.000Z"
+    },
+    {
+      "id": "t-y5",
+      "tokenNumber": "DL-E-001",
+      "serviceName": "Driving License",
+      "sessionName": "Evening",
+      "citizenName": "Vikram Seth",
+      "govId": "1212-3434-5656",
+      "status": "Completed",
+      "counterNumber": 1,
+      "bookingTime": "2026-07-03T14:10:00.000Z",
+      "calledTime": "2026-07-03T14:15:00.000Z",
+      "completedTime": "2026-07-03T14:32:00.000Z"
+    },
+    {
+      "id": "t-y6",
+      "tokenNumber": "AV-E-001",
+      "serviceName": "Aadhaar Verification",
+      "sessionName": "Evening",
+      "citizenName": "Maya Ali",
+      "govId": "2323-4545-6767",
+      "status": "Completed",
+      "counterNumber": 2,
+      "bookingTime": "2026-07-03T15:00:00.000Z",
+      "calledTime": "2026-07-03T15:10:00.000Z",
+      "completedTime": "2026-07-03T15:25:00.000Z"
+    },
+    {
+      "id": "t-t1",
+      "tokenNumber": "DL-M-001",
+      "serviceName": "Driving License",
+      "sessionName": "Morning",
+      "citizenName": "Rajesh Kumar",
+      "govId": "1234-5678-9012",
+      "status": "Completed",
+      "counterNumber": 1,
+      "bookingTime": "2026-07-04T09:05:00.000Z",
+      "calledTime": "2026-07-04T09:10:00.000Z",
+      "completedTime": "2026-07-04T09:22:00.000Z"
+    },
+    {
+      "id": "t-t2",
+      "tokenNumber": "DL-M-002",
+      "serviceName": "Driving License",
+      "sessionName": "Morning",
+      "citizenName": "Priya Patel",
+      "govId": "9876-5432-1098",
+      "status": "Serving",
+      "counterNumber": 2,
+      "bookingTime": "2026-07-04T09:15:00.000Z",
+      "calledTime": "2026-07-04T09:25:00.000Z"
+    },
+    {
+      "id": "t-t3",
+      "tokenNumber": "AV-M-001",
+      "serviceName": "Aadhaar Verification",
+      "sessionName": "Morning",
+      "citizenName": "Amit Singh",
+      "govId": "5555-4444-3333",
+      "status": "Waiting",
+      "bookingTime": "2026-07-04T09:20:00.000Z",
+      "queuePosition": 1,
+      "estimatedTime": "15 mins"
+    },
+    {
+      "id": "t-t4",
+      "tokenNumber": "DL-M-003",
+      "serviceName": "Driving License",
+      "sessionName": "Morning",
+      "citizenName": "Sunita Sharma",
+      "govId": "1111-2222-3333",
+      "status": "Waiting",
+      "bookingTime": "2026-07-04T09:35:00.000Z",
+      "queuePosition": 1,
+      "estimatedTime": "20 mins"
+    },
+    {
+      "id": "t-t5",
+      "tokenNumber": "DL-M-004",
+      "serviceName": "Driving License",
+      "sessionName": "Morning",
+      "citizenName": "Kunal Kapoor",
+      "govId": "2222-3333-4444",
+      "status": "No Show",
+      "counterNumber": 1,
+      "bookingTime": "2026-07-04T09:10:00.000Z",
+      "calledTime": "2026-07-04T09:30:00.000Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1",
+      "timestamp": "2026-07-04T09:00:00.000Z",
+      "action": "QUEUE_RESET",
+      "details": "Daily counters restarted."
+    },
+    {
+      "id": "log-2",
+      "timestamp": "2026-07-04T09:10:00.000Z",
+      "action": "CALL_NEXT",
+      "userId": "u1",
+      "username": "officer1",
+      "details": "Called Token DL-M-001 to Counter 1."
+    },
+    {
+      "id": "log-3",
+      "timestamp": "2026-07-04T09:22:00.000Z",
+      "action": "COMPLETE_TOKEN",
+      "userId": "u1",
+      "username": "officer1",
+      "details": "Completed Token DL-M-001 at Counter 1."
+    },
+    {
+      "id": "log-4",
+      "timestamp": "2026-07-04T09:25:00.000Z",
+      "action": "CALL_NEXT",
+      "userId": "u2",
+      "username": "officer2",
+      "details": "Called Token DL-M-002 to Counter 2."
+    }
+  ]
+}

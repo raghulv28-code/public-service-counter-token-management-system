@@ -1,0 +1,6 @@
+{
+  "name": "Public Service Counter Token Management System",
+  "description": "A secure, modern, and professional counter token management system for citizen bookings, live LED-style token displays, and real-time officer queue management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
